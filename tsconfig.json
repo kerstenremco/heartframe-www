@@ -1,0 +1,23 @@
+{
+	"extends": "astro/tsconfigs/strict",
+	"compilerOptions": {
+		"jsx": "react-jsx",
+		"jsxImportSource": "react",
+		"baseUrl": "./src",
+		"paths": {
+			"@layouts/*": ["layouts/*"],
+			"@styles/*": ["styles/*"],
+			"@t/*": ["types/*"],
+			"@shared/*": ["components/ui/shared/*"],
+			"@ui/*": ["components/ui/*"],
+			"@screenshots/*": ["components/screenshots/*"],
+			"@reviews/*": ["components/reviews/*"],
+			"@features/*": ["components/features/*"],
+			"@faq/*": ["components/faq/*"],
+			"@hero/*": ["components/hero/*"],
+			"@footer/*": ["components/footer/*"],
+			"@social/*": ["components/social/*"],
+			"@utils/*": ["utils/*"]
+		}
+	}
+}
