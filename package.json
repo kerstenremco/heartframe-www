@@ -28,7 +28,7 @@
 	"dependencies": {
 		"@astrojs/react": "^5.0.0",
 		"@astrojs/sitemap": "^3.7.1",
-		"@tailwindcss/typography": "^0.5.19",
+		"@tailwindcss/typography": "^0.5.20",
 		"@tailwindcss/vite": "^4.2.1",
 		"astro": "^6.0.3",
 		"framer-motion": "^12.35.2",
